@@ -95,5 +95,5 @@ Interactive dashboard page with KPIs, trends, and breakdowns.
 
 ## 👤 Author
 
-**Tharun Girish**  
-Master’s student in Data Science | Aspiring Data Analyst / Data Engineer
+**Tharun Kumar Bettadalli Girish**  
+Master’s in Data Science | Aspiring Data Analyst / Data Engineer
